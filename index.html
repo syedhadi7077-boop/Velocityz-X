@@ -1,0 +1,489 @@
+CTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VELOCITY X — Power Without Compromise.</title>
+<meta name="description" content="VELOCITY X. An uncompromising hypercar manufacturer engineered at the edge of physics.">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================================= -->
+<!-- LOADER -->
+<!-- ============================================= -->
+<div id="loader" aria-hidden="true">
+  <div class="loader-inner">
+    <svg class="loader-mark" viewBox="0 0 120 60" aria-hidden="true">
+      <polygon points="0,60 24,0 40,0 20,60" fill="#D90429"/>
+      <polygon points="34,60 58,0 74,0 54,60" fill="#F5F5F5"/>
+    </svg>
+    <div class="loader-word">VELOCITY&nbsp;X</div>
+    <div class="loader-bar-track">
+      <div class="loader-bar-fill" id="loaderFill"></div>
+    </div>
+    <div class="loader-pct" id="loaderPct">00</div>
+  </div>
+</div>
+
+<!-- ============================================= -->
+<!-- NAVIGATION -->
+<!-- ============================================= -->
+<header id="siteNav" class="nav">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo" aria-label="Velocity X home">
+      <svg viewBox="0 0 120 60" class="nav-logo-mark" aria-hidden="true">
+        <polygon points="0,60 24,0 40,0 20,60" fill="#D90429"/>
+        <polygon points="34,60 58,0 74,0 54,60" fill="currentColor"/>
+      </svg>
+      <span>VELOCITY&nbsp;X</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#home" class="nav-link active" data-nav>Home</a>
+      <a href="#models" class="nav-link" data-nav>Models</a>
+      <a href="#performance" class="nav-link" data-nav>Performance</a>
+      <a href="#technology" class="nav-link" data-nav>Technology</a>
+      <a href="#gallery" class="nav-link" data-nav>Gallery</a>
+      <a href="#about" class="nav-link" data-nav>About</a>
+      <a href="#contact" class="nav-link" data-nav>Contact</a>
+      <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="nav-mobile" id="navMobile">
+    <a href="#home" data-nav>Home</a>
+    <a href="#models" data-nav>Models</a>
+    <a href="#performance" data-nav>Performance</a>
+    <a href="#technology" data-nav>Technology</a>
+    <a href="#gallery" data-nav>Gallery</a>
+    <a href="#about" data-nav>About</a>
+    <a href="#contact" data-nav>Contact</a>
+  </div>
+</header>
+
+<main id="smooth-content">
+
+  <!-- ============================================= -->
+  <!-- HERO -->
+  <!-- ============================================= -->
+  <section id="home" class="hero">
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+
+    <div class="hero-vignette" aria-hidden="true"></div>
+    <div class="hero-grid-overlay" aria-hidden="true"></div>
+
+    <div class="hero-hud hero-hud-tl" aria-hidden="true">
+      <span>SYS // ONLINE</span>
+    </div>
+    <div class="hero-hud hero-hud-tr" aria-hidden="true">
+      <span id="hudLat">25.276° N</span>
+      <span id="hudLng">55.296° E</span>
+    </div>
+    <div class="hero-hud hero-hud-bl" aria-hidden="true">
+      <span>MODEL // PROTOTYPE&nbsp;01</span>
+    </div>
+
+    <div class="hero-content">
+      <p class="eyebrow reveal-line"><span>Est. Prototype Division</span></p>
+      <h1 class="hero-title">
+        <span class="line reveal-mask"><span>VELOCITY</span></span>
+        <span class="line reveal-mask"><span class="outline">X</span></span>
+      </h1>
+      <p class="hero-tagline reveal-line"><span>Power Without Compromise.</span></p>
+      <p class="hero-desc reveal-fade">
+        Born from wind-tunnel obsession and carbon-fibre discipline, VELOCITY X exists
+        for one purpose: to translate raw engineering violence into absolute control.
+        Every curve is load-bearing. Every gram is justified.
+      </p>
+      <div class="hero-actions reveal-fade">
+        <a href="#models" class="btn btn-primary magnetic">
+          <span>Explore Collection</span>
+          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+        <a href="#performance" class="btn btn-ghost magnetic">
+          <span>Discover Performance</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="scroll-cue" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-cue-line"><i></i></div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- FEATURED MODELS -->
+  <!-- ============================================= -->
+  <section id="models" class="models">
+    <div class="section-head">
+      <p class="eyebrow">The Range</p>
+      <h2 class="section-title">Three cars. Zero compromises.</h2>
+      <p class="section-sub">Each VELOCITY X model is a distinct answer to the same question — what happens when downforce, weight and power stop competing with each other.</p>
+    </div>
+
+    <div class="model-grid">
+
+      <article class="model-card" data-tilt>
+        <div class="model-card-media">
+          <img src="Assets/side-view.png" alt="Ravage GT">
+          <span class="model-tag">Track</span>
+        </div>
+        <div class="model-card-body">
+          <h3>Ravage GT</h3>
+          <p class="model-desc">Naturally-aspirated V10, aero-first chassis built for the circuit.</p>
+          <div class="model-stats">
+            <div><span class="stat-num">988</span><span class="stat-label">HP</span></div>
+            <div><span class="stat-num">217</span><span class="stat-label">MPH</span></div>
+            <div><span class="stat-num">2.4</span><span class="stat-label">0–60 s</span></div>
+          </div>
+          <a href="#contact" class="model-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="model-card" data-tilt>
+        <div class="model-card-media">
+          <img src="Assets/hero-front.png" alt="Meridian S">
+          <span class="model-tag">Grand Tourer</span>
+        </div>
+        <div class="model-card-body">
+          <h3>Meridian S</h3>
+          <p class="model-desc">Twin-turbo V8 hybrid, engineered for continent-crossing speed.</p>
+          <div class="model-stats">
+            <div><span class="stat-num">1,050</span><span class="stat-label">HP</span></div>
+            <div><span class="stat-num">223</span><span class="stat-label">MPH</span></div>
+            <div><span class="stat-num">2.1</span><span class="stat-label">0–60 s</span></div>
+          </div>
+          <a href="#contact" class="model-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+      <article class="model-card" data-tilt>
+        <div class="model-card-media">
+          <img src="Assets/rear-view.png" alt="Nemesis One">
+          <span class="model-tag">Hypercar</span>
+        </div>
+        <div class="model-card-body">
+          <h3>Nemesis One</h3>
+          <p class="model-desc">Electric tri-motor flagship. Zero emissions, zero mercy.</p>
+          <div class="model-stats">
+            <div><span class="stat-num">1,842</span><span class="stat-label">HP</span></div>
+            <div><span class="stat-num">254</span><span class="stat-label">MPH</span></div>
+            <div><span class="stat-num">1.7</span><span class="stat-label">0–60 s</span></div>
+          </div>
+          <a href="#contact" class="model-link">View Details <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- PERFORMANCE -->
+  <!-- ============================================= -->
+  <section id="performance" class="performance">
+    <div class="section-head light">
+      <p class="eyebrow">Telemetry</p>
+      <h2 class="section-title">Numbers that don't apologize.</h2>
+      <p class="section-sub">Flagship figures from Nemesis One, recorded at the VELOCITY X proving grounds.</p>
+    </div>
+
+    <div class="perf-grid">
+      <div class="perf-stat">
+        <div class="perf-num" data-count="1842" data-suffix="">0</div>
+        <div class="perf-label">Horsepower</div>
+        <div class="perf-bar"><span data-fill="96"></span></div>
+      </div>
+      <div class="perf-stat">
+        <div class="perf-num" data-count="1.7" data-suffix="s" data-decimal="1">0</div>
+        <div class="perf-label">0–60 mph</div>
+        <div class="perf-bar"><span data-fill="99"></span></div>
+      </div>
+      <div class="perf-stat">
+        <div class="perf-num" data-count="254" data-suffix=" mph">0</div>
+        <div class="perf-label">Top Speed</div>
+        <div class="perf-bar"><span data-fill="91"></span></div>
+      </div>
+      <div class="perf-stat">
+        <div class="perf-num" data-count="1476" data-suffix=" lb-ft">0</div>
+        <div class="perf-label">Torque</div>
+        <div class="perf-bar"><span data-fill="88"></span></div>
+      </div>
+    </div>
+
+    <div class="perf-graph-wrap">
+      <div class="perf-graph-head">
+        <span>Power Delivery Curve</span>
+        <span class="perf-graph-legend"><i></i> Torque &nbsp; <i class="alt"></i> Horsepower</span>
+      </div>
+      <svg viewBox="0 0 800 260" class="perf-graph" id="perfGraph" preserveAspectRatio="none" aria-hidden="true">
+        <line x1="0" y1="65" x2="800" y2="65" class="grid-line"/>
+        <line x1="0" y1="130" x2="800" y2="130" class="grid-line"/>
+        <line x1="0" y1="195" x2="800" y2="195" class="grid-line"/>
+        <path id="torqueLine" class="graph-line alt" d="M0,190 C120,120 220,60 340,55 C460,50 560,90 800,150" />
+        <path id="hpLine" class="graph-line" d="M0,230 C150,210 300,150 450,80 C600,20 700,20 800,15" />
+      </svg>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- TECHNOLOGY -->
+  <!-- ============================================= -->
+  <section id="technology" class="technology">
+    <div class="section-head">
+      <p class="eyebrow">Engineering</p>
+      <h2 class="section-title">Built from the inside out.</h2>
+      <p class="section-sub">Four systems working as one nervous system — every one of them load-bearing, none of them decorative.</p>
+    </div>
+
+    <div class="tech-grid">
+      <div class="tech-card reveal-up">
+        <div class="tech-icon"><i class="fa-solid fa-bolt"></i></div>
+        <h3>Tri-Motor Drive</h3>
+        <p>Independent torque vectoring across three motors, recalculated 1,000 times per second for corner-exact traction.</p>
+      </div>
+      <div class="tech-card reveal-up">
+        <div class="tech-icon"><i class="fa-solid fa-wind"></i></div>
+        <h3>Active Aero</h3>
+        <p>Hydraulic flaps and a deployable rear wing generate up to 2,200 lb of downforce without adding drag at cruise.</p>
+      </div>
+      <div class="tech-card reveal-up">
+        <div class="tech-icon"><i class="fa-solid fa-cubes"></i></div>
+        <h3>Monocoque Carbon Cell</h3>
+        <p>A single carbon-fibre tub weighing 94 kg, stiffer than steel and central to every crash structure on the car.</p>
+      </div>
+      <div class="tech-card reveal-up">
+        <div class="tech-icon"><i class="fa-solid fa-gauge-high"></i></div>
+        <h3>Adaptive Chassis</h3>
+        <p>Magnetorheological dampers read the road 2,000 times a second, switching character between comfort and track.</p>
+      </div>
+      <div class="tech-card reveal-up">
+        <div class="tech-icon"><i class="fa-solid fa-temperature-half"></i></div>
+        <h3>Thermal Core</h3>
+        <p>A closed-loop cooling architecture keeps battery and motor temperatures within 3°C under full track load.</p>
+      </div>
+      <div class="tech-card reveal-up">
+        <div class="tech-icon"><i class="fa-solid fa-microchip"></i></div>
+        <h3>Neural Drive Logic</h3>
+        <p>An onboard model learns your inputs and pre-loads torque before you finish turning the wheel.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- GALLERY -->
+  <!-- ============================================= -->
+  <section id="gallery" class="gallery">
+    <div class="section-head">
+      <p class="eyebrow">Gallery</p>
+      <h2 class="section-title">Every angle, under studio light.</h2>
+    </div>
+
+    <div class="masonry" id="masonryGrid">
+      <button class="masonry-item span-tall" data-caption="Nemesis One — Front Three-Quarter" style="--h1:#0a0a0c;--h2:#3a0510;--h3:#D90429;">
+        <img src="./Assets/hero-front.png" alt="Hero Front">
+        <span class="masonry-overlay"><i class="fa-solid fa-expand"></i></span>
+      </button>
+      <button class="masonry-item" data-caption="Ravage GT — Rear Diffuser" style="--h1:#111114;--h2:#2a2a2e;--h3:#8b8f96;">
+        <img src="Assets/interior.png" alt="Interior">
+        <span class="masonry-overlay"><i class="fa-solid fa-expand"></i></span>
+      </button>
+      <button class="masonry-item span-wide" data-caption="Meridian S — Cabin Detail" style="--h1:#08080a;--h2:#1f1f22;--h3:#D90429;">
+        <img src="Assets/rear-view.png" alt="Rear View">
+        <span class="masonry-overlay"><i class="fa-solid fa-expand"></i></span>
+      </button>
+      <button class="masonry-item" data-caption="Nemesis One — Headlight Study" style="--h1:#0c0c0e;--h2:#3a0510;--h3:#B8BCC4;">
+        <img src="Assets/side-view.png" alt="Side View">
+        <span class="masonry-overlay"><i class="fa-solid fa-expand"></i></span>
+      </button>
+      <button class="masonry-item span-tall" data-caption="Ravage GT — Track Session" style="--h1:#0a0a0c;--h2:#1a1a1d;--h3:#D90429;">
+        <img src="Assets/engine.png" alt="Engine">
+        <span class="masonry-overlay"><i class="fa-solid fa-expand"></i></span>
+      </button>
+      <button class="masonry-item" data-caption="Meridian S — Profile" style="--h1:#111114;--h2:#2a2a2e;--h3:#8b8f96;">
+        <img src="Assets/headlights.png" alt="Headlights">
+        <span class="masonry-overlay"><i class="fa-solid fa-expand"></i></span>
+      </button>
+      <button class="masonry-item span-wide" data-caption="Nemesis One — Wind Tunnel" style="--h1:#08080a;--h2:#1f1f22;--h3:#D90429;">
+        <img src="Assets/wheels.png" alt="Wheels">
+        <span class="masonry-overlay"><i class="fa-solid fa-expand"></i></span>
+      </button>
+    </div>
+  </section>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close gallery image"><i class="fa-solid fa-xmark"></i></button>
+    <div class="lightbox-canvas" id="lightboxCanvas"></div>
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+
+  <!-- ============================================= -->
+  <!-- ABOUT -->
+  <!-- ============================================= -->
+  <section id="about" class="about">
+    <div class="about-inner">
+      <div class="about-copy">
+        <p class="eyebrow">The Company</p>
+        <h2 class="section-title">Founded on a refusal to choose.</h2>
+        <p class="about-lead">
+          VELOCITY X started as a disagreement. Our founders — a race engineer and an
+          aerodynamicist — were told that light cars couldn't be safe, and safe cars
+          couldn't be fast. They spent six years proving otherwise.
+        </p>
+        <p class="about-body">
+          Today the company operates one facility, one production line, and one
+          standard: if a component doesn't reduce lap time, save weight, or protect
+          the driver, it doesn't ship. That discipline is the entire brand.
+        </p>
+
+        <div class="about-mv">
+          <div>
+            <h4>Mission</h4>
+            <p>Build the most honest performance car of its era — no badge engineering, no borrowed platforms.</p>
+          </div>
+          <div>
+            <h4>Vision</h4>
+            <p>A world where electrified performance is measured in emotion, not just numbers.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-timeline">
+        <div class="timeline-track" aria-hidden="true"></div>
+        <div class="timeline-item">
+          <span class="timeline-year">2016</span>
+          <p>Two engineers leave their F1 teams to build a chassis from a blank sheet.</p>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-year">2019</span>
+          <p>First rolling prototype completes 500 laps at the VELOCITY X test track.</p>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-year">2022</span>
+          <p>Ravage GT enters limited production — 48 units, sold before reveal.</p>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-year">2025</span>
+          <p>Nemesis One sets an internal closed-course record of 254 mph.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================= -->
+  <!-- CONTACT -->
+  <!-- ============================================= -->
+  <section id="contact" class="contact">
+    <div class="contact-inner">
+      <div class="contact-left">
+        <p class="eyebrow">Enquiries</p>
+        <h2 class="section-title">Request a private viewing.</h2>
+        <p class="section-sub">Speak with a VELOCITY X client advisor about allocation, specification and delivery.</p>
+
+        <ul class="contact-info">
+          <li><i class="fa-solid fa-location-dot"></i> Maranello Industrial District, Modena, Italy</li>
+          <li><i class="fa-solid fa-phone"></i> +92 316 3227370</li>
+          <li><i class="fa-solid fa-envelope"></i> syedhadi7077@gmail.com</li>
+        </ul>
+
+        <div class="contact-map" aria-hidden="true">
+          <div class="map-grid"></div>
+          <div class="map-pin"><i class="fa-solid fa-location-dot"></i></div>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <div class="form-field">
+            <input type="text" id="fName" required placeholder=" ">
+            <label for="fName">Full Name</label>
+          </div>
+          <div class="form-field">
+            <input type="email" id="fEmail" required placeholder=" ">
+            <label for="fEmail">Email Address</label>
+          </div>
+        </div>
+        <div class="form-field">
+          <select id="fModel" required>
+            <option value="" disabled selected hidden></option>
+            <option>Ravage GT</option>
+            <option>Meridian S</option>
+            <option>Nemesis One</option>
+          </select>
+          <label for="fModel" class="select-label">Model of Interest</label>
+        </div>
+        <div class="form-field">
+          <textarea id="fMsg" rows="4" placeholder=" "></textarea>
+          <label for="fMsg">Message</label>
+        </div>
+        <button type="submit" class="btn btn-primary magnetic form-submit">
+          <span id="submitText">Send Enquiry</span>
+          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================= -->
+<!-- FOOTER -->
+<!-- ============================================= -->
+<footer class="footer">
+  <div class="footer-top">
+    <a href="#home" class="nav-logo footer-logo">
+      <svg viewBox="0 0 120 60" class="nav-logo-mark" aria-hidden="true">
+        <polygon points="0,60 24,0 40,0 20,60" fill="#D90429"/>
+        <polygon points="34,60 58,0 74,0 54,60" fill="currentColor"/>
+      </svg>
+      <span>VELOCITY&nbsp;X</span>
+    </a>
+
+    <form class="newsletter" id="newsletterForm">
+      <label for="newsEmail">Join the register for release updates</label>
+      <div class="newsletter-row">
+        <input type="email" id="newsEmail" placeholder="Your email address" required>
+        <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </form>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="footer-social">
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+    </div>
+    <p>&copy; <span id="year"></span> Velocity X Motors. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================================= -->
+<!-- SCRIPTS -->
+<!-- ============================================= -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
